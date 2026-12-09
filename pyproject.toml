@@ -1,0 +1,25 @@
+[project]
+name = "bad-apple-paintings"
+version = "0.1.0"
+description = "Bad Apple!! redrawn as an adaptive grid of crops from real public-domain paintings"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.0",
+    "requests>=2.31",
+    "torch>=2.4",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+bad-apple-paintings = "bad_apple_paintings.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["bad_apple_paintings", "bad_apple_paintings.sources"]
